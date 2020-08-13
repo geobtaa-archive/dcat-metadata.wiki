@@ -1,1 +1,1 @@
-![ArcGIS Open Portals](dcat-metadata.wiki/images/ArcGIS Open Portals.png)
+![ArcGIS Open Portals](https://user-images.githubusercontent.com/66186715/90158085-28d10600-dd54-11ea-88da-12dbefb42a46.png)
