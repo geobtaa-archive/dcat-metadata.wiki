@@ -1,4 +1,4 @@
-1. Open the Start menu and find the **Anaconda prompt** under the **Anaconda3** folder
+1. Open the Start menu and find the **Anaconda prompt** under the **_Anaconda3_** folder
 <p float="left" align="center">
   <img src="https://user-images.githubusercontent.com/66186715/90172055-0fd25000-dd68-11ea-870d-db6bed9c1040.png" width="200" />
   <img src="https://user-images.githubusercontent.com/66186715/90172697-01386880-dd69-11ea-9689-246c69226e15.png" width="655" /> 
@@ -11,7 +11,7 @@
 
    >The command **cd** (Change Directory) enables you to navigate to another folder. 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/66186715/90172666-f8e02d80-dd68-11ea-8cc5-6d0776ee1a07.png" width="700"/>
+  <img src="https://user-images.githubusercontent.com/66186715/90172666-f8e02d80-dd68-11ea-8cc5-6d0776ee1a07.png" width="600"/>
 </p>
 
 3. Navigate to the ***dcat-metadata*** folder, some changes need to be made manually for the Python script. Open **harvest.py**, scroll down to a section commented as *Manual items to change!* Remember to save the script after editing. 
@@ -19,10 +19,10 @@
    - **ActionDate** - The date the script is being run
    - **PreviousActionDate** - The date of the previous re-accession
    - **directory** - the file path of the ***dcat-metadata*** folder
+   <br>
 
    > Note that if you are using MAC or Linux operating system, please use the directory below.
 
-   <br>
 
    ```python
    ######################################
@@ -62,7 +62,7 @@
    This step is to make sure the ***jsons*** folder contains JSON files downloaded from the previous date.<br>
    Otherwise, the script could not check how metadata has changed in each data portal. 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/66186715/90172764-13b2a200-dd69-11ea-92ac-43c406e63617.png" width="700"/>
+  <img src="https://user-images.githubusercontent.com/66186715/90172764-13b2a200-dd69-11ea-92ac-43c406e63617.png" width="600"/>
 </p>
 
 5. In the Anaconda prompt, type in `python harvest.py` to execute the script
@@ -81,10 +81,10 @@
    > Tip: Make sure the file size isn’t 0 KB, otherwise you may get into trouble. 
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/66186715/90172909-43fa4080-dd69-11ea-9231-c2960e36a3b4.png" width="700"/>
+  <img src="https://user-images.githubusercontent.com/66186715/90172909-43fa4080-dd69-11ea-9231-c2960e36a3b4.png" width="600"/>
 </p>
 
 7. Same as before, go to ***jsons*** folder, check if JSON files are downloaded. 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/66186715/90172922-465c9a80-dd69-11ea-95f4-09b04f7afa56.png" width="700"/>
+  <img src="https://user-images.githubusercontent.com/66186715/90172922-465c9a80-dd69-11ea-95f4-09b04f7afa56.png" width="600"/>
 </p>
