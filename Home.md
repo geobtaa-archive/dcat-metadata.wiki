@@ -1,0 +1,6 @@
+
+# Workflow for processing the DCAT metadata
+
+This document corresponds to [Step 2: Metadata transformation](https://docs.google.com/document/d/1VzfvYYkUwSCrKhlfk4bPyq0iIqabjBojXW6Oxc1niWs/edit#heading=h.5p22sbmarwex) of the [Metadata Handbook](https://docs.google.com/document/d/1VzfvYYkUwSCrKhlfk4bPyq0iIqabjBojXW6Oxc1niWs/edit#heading=h.2f3trvgqszzo), but with step by step instructions to walk through the process of acquiring the metadata via different methods. The purpose of this process is to transform other metadata formats into spreadsheets, which are stored in [-ArcGIS Portals](https://drive.google.com/drive/u/0/folders/1ERBc0LFQ2hbdrjOxHohFPTUEuFiywqtt) or [-Socrata Portals](https://drive.google.com/drive/u/0/folders/1phrEOVDoUGq0WaKQyG-XaWULddz3Xmw7) folder in Google Drive depending on the metadata schema: ArcGIS Open Data Portals (HUB) and Socrata. 
+
+To keep the BTAA Geoportal search tool from returning broken links and to capture newly added resources due to the instability of data sources, it is necessary to re-check data portals frequently. 
