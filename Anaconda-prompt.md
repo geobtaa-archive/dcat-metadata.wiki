@@ -1,7 +1,7 @@
 1. Open the Start menu and find the **Anaconda prompt** under the **Anaconda3** folder
 <p float="left" align="center">
-  <img src="https://user-images.githubusercontent.com/66186715/90172055-0fd25000-dd68-11ea-870d-db6bed9c1040.png" width="215" />
-  <img src="https://user-images.githubusercontent.com/66186715/90172697-01386880-dd69-11ea-9689-246c69226e15.png" width="700" /> 
+  <img src="https://user-images.githubusercontent.com/66186715/90172055-0fd25000-dd68-11ea-870d-db6bed9c1040.png" width="200" />
+  <img src="https://user-images.githubusercontent.com/66186715/90172697-01386880-dd69-11ea-9689-246c69226e15.png" width="655" /> 
 </p>
 
 2. Type in `cd C:\Users\Zhouy\Documents\GitHub\dcat-metadata`
