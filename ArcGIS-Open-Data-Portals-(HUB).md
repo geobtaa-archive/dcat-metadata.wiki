@@ -1,0 +1,1 @@
+![ArcGIS Open Portals](dcat-metadata.wiki/images/ArcGIS Open Portals.png)
