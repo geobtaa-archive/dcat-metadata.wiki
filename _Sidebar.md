@@ -1,5 +1,5 @@
 <div>
-    <img src="https://lh6.googleusercontent.com/6A0L9oBHv0-omGp5PyckR5vnJoHVDYFqkJ1QCygXK_acNJA3n4na0B0UoXw8xC4IwenQer4YFbt-Oo6O-fLW48SF0Emh4kMYMzn-85MK7uBsqH1th2AS=w1280" width=50>
+    <img src="https://user-images.githubusercontent.com/66186715/90418555-e0c72180-e07a-11ea-9692-8c97cf870d06.png" width=80>
 </div>
 
 # [Processing the DCAT metadata](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki)
@@ -21,11 +21,11 @@
 * [Jupyter Notebook](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/Jupyter-Notebook)
 
 ### [Step 2: Normalize and augment records in the spreadsheet](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/Step-2:-Normalize-and-augment-records-in-the-spreadsheet)
-[Upload three csv reports to Google Drive](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/Upload-three-csv-reports-to-Google-Drive)
+[Uploading metadata](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/Upload-three-csv-reports-to-Google-Drive)
 
-Edit allNewItems_YYYYMMDD.csv
-1. [Format the spreadsheet](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/1.-Format-the-spreadsheet)
-2. Complete metadata records
+Editing metadata
+1. [Formatting the spreadsheet](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/1.-Format-the-spreadsheet)
+2. Completing metadata records
    * [Title](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/Title)
    * [Temporal Coverage, Date Range and Solr Year](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/Temporal-Coverage,-Date-Range-and-Solr-Year)
    * [Subject](https://github.com/BTAA-Geospatial-Data-Project/dcat-metadata/wiki/Subject)
