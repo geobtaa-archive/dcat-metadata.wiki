@@ -14,8 +14,6 @@
 
 3. Open the **harvest.ipynb**, scroll down to the cell `Step 2: Manual Items to Change!`. Same as the **harvest.py**, some changes need to be made manually. Jupyter Notebook would autosave all the changes for us. 
 
-   - **ActionDate** - The date the script is being run
-   - **PreviousActionDate** - The date of the previous re-accession
    - **directory** - the file path of the ***dcat-metadata*** folder
    <br>
    
