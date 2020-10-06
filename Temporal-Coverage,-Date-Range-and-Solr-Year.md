@@ -28,7 +28,7 @@
 
    ​					`="["&LEFT(K2, 4)&" TO "&RIGHT(K2, 4)&"]"`
 
-   Press **Ctrl + Shift + Down arrow** to select the **Title** column, press **Ctrl + X** to cut the text, and press **Ctrl + Shift + V** to paste only the value. 
+   Press **Ctrl + Shift + Down arrow** to select the **Date Range** column, press **Ctrl + X** to cut the text, and press **Ctrl + Shift + V** to paste only the value. 
 
 <p align="center"><img src="https://user-images.githubusercontent.com/66186715/90197478-5fc70c00-dd94-11ea-9349-554acb3a01e5.png" width=655></p>
    
@@ -38,7 +38,7 @@
 
    ​								`=LEFT(K2, 4)`
 
-   Press **Ctrl + Shift + Down arrow** to select the **Title** column, press **Ctrl + X** to cut the text, and press **Ctrl + Shift + V** to paste only the value. 
+   Press **Ctrl + Shift + Down arrow** to select the **Solr Year** column, press **Ctrl + X** to cut the text, and press **Ctrl + Shift + V** to paste only the value. 
 
 <p align="center"><img src="https://user-images.githubusercontent.com/66186715/90197496-70778200-dd94-11ea-8028-4cc046bfafaf.png" width=655></p>
 
